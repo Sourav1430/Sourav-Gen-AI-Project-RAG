@@ -1,0 +1,5 @@
+.env
+test.py
+pyproject.toml
+uv.lock
+.python-version
